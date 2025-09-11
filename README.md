@@ -19,6 +19,18 @@ Este repositório contém a atividade prática da disciplina de **Inteligência 
 
 ---
 
+## 📂 Dataset Utilizado
+
+Foi utilizado o **Iris Dataset**, disponível no `sklearn.datasets`.  
+
+**Motivos da escolha:**  
+- Dataset clássico para problemas de classificação.  
+- Possui 150 amostras, com 4 features numéricas (comprimento e largura de pétalas e sépalas).  
+- Bem equilibrado entre as 3 classes (setosa, versicolor e virginica).  
+- Permite testar e comparar diferentes modelos de classificação de forma simples e clara.  
+
+---
+
 ## 🎯 Objetivos
 
 1. Compreender o conceito de **classificação supervisionada**.  
