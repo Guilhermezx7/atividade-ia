@@ -16,13 +16,13 @@ O notebook completo está disponível em [atividade_ia.pdf](atividade_ia.pdf).
 
 ## Estrutura do Projeto
 
-- `01_imports.py` → Importações e explicações teóricas  
-- `02_dataset.py` → Carregamento e exploração do dataset  
-- `03_preprocessamento.py` → Pré-processamento e divisão treino/teste  
-- `04_modelos.py` → Definição dos modelos  
-- `05_treino_avaliacao.py` → Treinamento e avaliação dos modelos  
-- `06_resultados.py` → Impressão dos resultados e gráfico comparativo  
-- `07_conclusao.py` → Conclusões e melhorias sugeridas  
+- `imports.py` → Importações e explicações teóricas  
+- `dataset.py` → Carregamento e exploração do dataset  
+- `preprocessamento.py` → Pré-processamento e divisão treino/teste  
+- `modelos.py` → Definição dos modelos  
+- `treino_avaliacao.py` → Treinamento e avaliação dos modelos  
+- `resultados.py` → Impressão dos resultados e gráfico comparativo  
+- `conclusao.py` → Conclusões e melhorias sugeridas  
 - `main.py` → Executa todas as etapas acima em sequência  
 
 ---
@@ -54,7 +54,7 @@ python main.py
 
 ### 5. Executar arquivos individuais (exemplo)
 ```bash
-python 02_dataset.py
+python dataset.py
 ```
 
 ---
