@@ -1,45 +1,63 @@
-Atividade de IA - Classificação Supervisionada
-Python Colab License
+# Atividade de Inteligência Artificial
 
-Abrir no Colab
+Este repositório contém a atividade prática da disciplina de **Inteligência Artificial**, cujo objetivo foi aplicar algoritmos de classificação supervisionada em um dataset real, avaliando seus desempenhos.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilhermezx7/atividade-ia/blob/main/atividade_ia.ipynb)
+---
+
+## 📌 Estrutura do Projeto
+
+- `atividade_ia.ipynb`: Notebook principal contendo todo o desenvolvimento da atividade, incluindo:
+  - Escolha do dataset
+  - Pré-processamento dos dados
+  - Divisão em treino e teste
+  - Treinamento dos modelos
+  - Avaliação e comparação de resultados
+- `atividade_ia.pdf`: Exportação do notebook em formato PDF (para entrega).
+- `README.md`: Documento explicativo sobre o projeto.
+
+---
+
+## 🎯 Objetivos
+
+1. Compreender o conceito de **classificação supervisionada**.  
+2. Aplicar os algoritmos:  
+   - Decision Tree  
+   - K-Nearest Neighbors (KNN)  
+   - Logistic Regression  
+3. Avaliar os modelos com métricas como:
+   - Acurácia
+   - Matriz de confusão
+   - Precisão, Recall e F1-Score
+4. Comparar os resultados de desempenho entre os modelos.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- Python 3  
+- Pandas  
+- Numpy  
+- Scikit-learn  
+- Matplotlib  
+
+---
+
+## 📊 Resultados
+
+O gráfico a seguir mostra a comparação de acurácia entre os modelos:
+
+![Gráfico de Acurácia](imagens/comparacao_acuracia.png)
 
 
-Descrição
-Projeto de classificação supervisionada utilizando o dataset Iris.
-Foram comparados três algoritmos: Decision Tree, KNN e Logistic Regression, com métricas de avaliação (acurácia, f1-score e matriz de confusão) e gráfico comparativo de desempenho.
+---
 
-## Arquivos Disponíveis
+## ✅ Conclusão
 
-- **atividade_ia.pdf** → Relatório final do projeto em PDF.  
-- **atividade_ia.ipynb** → Notebook completo para execução no Jupyter/Google Colab.  
+Os modelos apresentaram desempenhos semelhantes no dataset escolhido.  
+Cada algoritmo possui vantagens e desvantagens dependendo do tipo de dado e problema, mas a **árvore de decisão** e a **regressão logística** mostraram resultados consistentes.  
 
+---
 
-Estrutura do Projeto
-imports.py → Importações e explicações teóricas
-dataset.py → Carregamento e exploração do dataset
-preprocessamento.py → Pré-processamento e divisão treino/teste
-modelos.py → Definição dos modelos
-treino_avaliacao.py → Treinamento e avaliação dos modelos
-resultados.py → Impressão dos resultados e gráfico comparativo
-conclusao.py → Conclusões e melhorias sugeridas
-main.py → Executa todas as etapas acima em sequência
-Como Executar
-1. Clonar o repositório
-git clone https://github.com/Guilhermezx7/atividade-ia.git
-cd atividade-ia
-2. Criar ambiente virtual (opcional, recomendado)
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-venv\Scripts\activate     # Windows
-3. Instalar dependências
-pip install -r requirements.txt
-4. Rodar o projeto completo
-python main.py
-5. Executar arquivos individuais (exemplo)
-python dataset.py
-Licença
-Este projeto está sob a licença MIT.
+## 👨‍💻 Autores
 
-o arquivoo ipynb esta tbm no git 
+- Guilherme Augusto  
