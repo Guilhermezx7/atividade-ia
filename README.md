@@ -90,6 +90,12 @@ O gráfico a seguir mostra a comparação de acurácia entre os modelos:
 
 ---
 
+
+## Licença
+
+Este projeto está licenciado sob a [MIT License](https://opensource.org/licenses/MIT).
+
+
 ## ✅ Conclusão
 
 Os modelos apresentaram desempenhos semelhantes no dataset escolhido.  
